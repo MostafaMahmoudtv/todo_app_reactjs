@@ -1,38 +1,65 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+body {
+  background-color: #ddd;
+    height: 100vh; /* Full viewport height */
   display: flex;
-  flex-direction: column;
+  justify-content: center; /* Horizontal */
+  align-items: center;  
+}
+.app{
+  padding: 2rem;
+  background-color: white;
+  border-radius: 15px;
+}
+.container {
+  width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  height: 100vh;
+  background-color: #ddd;
+}
+input{
+  padding: 0.5rem;
+  border-radius: 7px;
+  border: 2px solid #ddd;
+}
+button{
+  padding: 0.5rem;
+  border-radius: 15px;
+  border: none;
   color: white;
+  font-weight: bold;
+  margin-left: 5px;
+  
+  background-color: rgb(7, 207, 7);
 }
+ul{
+  list-style: none;
 
-.App-link {
-  color: #61dafb;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+ul li{
+  margin-top: 2px;
+border: 2px solid #ddd;
+padding: 0.4rem;
+border-radius: 7px;
+color: white;
+font-weight: bold;
+background-color: rgb(7, 207, 7);
+  
+}
+.added_item{
+  display: flex;
+  justify-content: space-between;
+}
+.delete_icon{
+  cursor: pointer;
+  margin-left: 4px;
+  background-color: rgb(255, 11, 11);
 }

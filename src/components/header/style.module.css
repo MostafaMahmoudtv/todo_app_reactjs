@@ -1,0 +1,16 @@
+.card{
+    width:100vh;
+    height: auto;
+}
+button{
+    margin: 10px;
+    width: 100px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+.card div{
+    width: 20px;
+    height: 20px;
+    margin-left:120px;
+}

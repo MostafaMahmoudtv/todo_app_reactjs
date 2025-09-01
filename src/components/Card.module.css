@@ -1,0 +1,11 @@
+.card {
+  width: 150px;
+  height: 200px;
+}
+
+.card img {
+  width: 150px;
+  height: 200px;
+  filter: blur(7px);
+  display: inline-block;
+}
